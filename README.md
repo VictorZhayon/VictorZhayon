@@ -87,4 +87,3 @@ An AI-powered tech career discovery platform. Users take a 40-question quiz, and
 [![Twitter / X](https://img.shields.io/badge/-Twitter%20%2F%20X-000000?logo=x&logoColor=white&style=for-the-badge)](https://x.com/zhayon_io)
 [![Email](https://img.shields.io/badge/-Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge)](mailto:victorzion1@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](https://wa.link/xge0dd)
-[![CV](https://img.shields.io/badge/-Curriculum%20Vitae-4285F4?logo=googledocs&logoColor=white&style=for-the-badge)](https://docs.google.com/document/d/1LdjdcKI-OBg_461-3QkrF6uzZTf2bqBFI6ttfNOU5lE/edit?usp=sharing)
